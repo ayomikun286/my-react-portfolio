@@ -37,7 +37,7 @@ export default function HeroSection({ onOpenProject }) {
             icon={faLinkedin}
             className='text-white hover:text-sky-400 transform transition-all duration-200 hover:scale-125 cursor-pointer' /></a>
 
-          <a href='https://wa.me/2348116541869?text=Hello%20Ayomikun%2C%20I%20got%20your%20contact%20and%20I%27m%20interested%20in%20your%20web%20development%20services%20or%20coding%20classes.' target='_blank'> <FontAwesomeIcon
+          <a href='https://wa.me/2347076245187?text=Hello%20Ayomikun%2C%20I%20got%20your%20contact%20and%20I%27m%20interested%20in%20your%20web%20development%20services%20or%20coding%20classes.' target='_blank'> <FontAwesomeIcon
             icon={faWhatsapp}
             className='text-white hover:text-sky-400 transform transition-all duration-200 hover:scale-125 cursor-pointer' /></a>
 
